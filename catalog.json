@@ -4,13 +4,13 @@
     {
       "id": "blackout-protocol",
       "title": "BLACKOUT PROTOCOL",
-      "genre": "SURVIVAL HORROR  /  FPS",
-      "description": "Explore the dark. Every shot has a consequence. Fight your way through an abandoned mall in Deadbyte's time-echo horror shooter.",
+      "genre": "OPERATION 02     /     ARSENAL",
+      "description": "Build five kits. Master twelve weapons. Test your aim on the range or host a private match with friends.",
       "repo": "timmy-dev/blackout-protocol-releases",
       "legacy_asset": "BlackoutProtocol-Windows-x64.exe",
       "entrypoint": "BlackoutProtocol-Windows-x64.exe",
-      "art": "blackout.jpg",
-      "status": "Early development"
+      "art": "arsenal14.jpg",
+      "status": "Windows PC"
     }
   ]
 }
