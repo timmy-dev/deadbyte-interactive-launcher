@@ -14,7 +14,7 @@ Your Deadbyte games, together on Windows.
 
 ### Featured game &nbsp; / &nbsp; BLACKOUT PROTOCOL
 
-The mall has gone dark. Every shot leaves an echo. Enter **The Black Archive** or sharpen your aim against bots.
+**Operation Afterdark** is live. Host a private match with friends through Epic Online Services, enter **The Black Archive** solo or sharpen your aim against bots. The Windows installer includes the game and handles device sign-in automatically.
 
 [Explore BLACKOUT PROTOCOL →](https://github.com/timmy-dev/blackout-protocol-releases)
 
