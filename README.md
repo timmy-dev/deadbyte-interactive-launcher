@@ -4,9 +4,13 @@ Windows PC game hub by **Deadbyte Interactive**. Discover, install, play, verify
 
 ## Player installation
 
-Download **DeadbyteInteractiveLauncher-Setup.exe** from [Releases](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases). Run it and accept the per-user installation. The setup is unsigned; only download from this official repository. Launcher files live in `%LOCALAPPDATA%\Deadbyte Interactive\Launcher`, game files in `%LOCALAPPDATA%\Deadbyte Interactive\Games`. Use Windows Installed Apps to remove the launcher; games remain installed. You can also uninstall games individually in Library. Actual game saves should be stored outside managed install directories.
+[Download Deadbyte Interactive Launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe)
 
-Open Discover, install BLACKOUT PROTOCOL, then play it from the launcher, Desktop or Start Menu. The launcher checks for updates when it opens and every 15 minutes unless disabled. Updates are visible as an Update button. Play installed games offline. Downloads are staged and SHA-256 verified before replacing the previous game build. The hub's own update downloads the new setup, then restarts into the new client.
+Run the unsigned Windows x64 setup for your Windows account. Choose **Yes** to include BLACKOUT PROTOCOL. Campaign and bot practice are available. Private Epic play requires separate developer configuration.
+
+Open Library to play, verify files, repair or remove games. Game shortcuts open through the launcher. You can also uninstall managed games from Windows Installed Apps. Remove all managed games before removing the launcher.
+
+The launcher checks for new releases at startup and optionally every 15 minutes. Select **Update & restart** for the launcher or **Update** for an individual game. Close the game first. The launcher checks SHA-256 digests before installing updates.
 
 ## Publisher: publish a new game
 
@@ -25,11 +29,11 @@ Open Discover, install BLACKOUT PROTOCOL, then play it from the launcher, Deskto
    python publisher.py catalog my-game "MY GAME" timmy-dev/my-game-releases MyGame.exe --genre "ADVENTURE" --description "A new Deadbyte adventure"
    ```
 
-Players see the new entry when the catalog refreshes. The existing BLACKOUT PROTOCOL v0.10.1 uses its official single-executable release asset; future releases can upload `deadbyte-manifest.json` and payload files without changing the hub. Keep the entrypoint path stable, because game desktop shortcuts target that file directly. Games must store saves/config outside the managed installation directory.
+Players see the new entry when the catalog refreshes. BLACKOUT PROTOCOL v0.12.0 uses a manifest and individual payloads. Games must store saves/config outside the managed installation directory.
 
 ## Launcher release
 
-Edit `VERSION` in engine.py, test, push to main, and run the GitHub Actions workflow **Build and publish Windows launcher**. It builds the Windows one-file installer, runs tests and a UI smoke test, then creates a stable release with the canonical setup asset. The workflow needs Actions enabled and contents write permission. Do not overwrite published tags/assets. For a local Windows build, run BUILD-AND-RUN-WINDOWS.cmd with Python 3.12 installed, or use the PyInstaller command from the workflow.
+The v0.2.0 release asset is the combined Windows preview. Use the release asset for installation. The original standalone launcher build workflow does not package the bundled game.
 
 ## Security / hosting limits
 
