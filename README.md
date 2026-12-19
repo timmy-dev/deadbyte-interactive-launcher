@@ -14,18 +14,17 @@ Your Deadbyte games, together on Windows.
 
 ### Featured game &nbsp; / &nbsp; BLACKOUT PROTOCOL
 
-**Operation 01 · Afterdark** continues with the Arsenal update. Host a private match with friends through Epic Online Services, enter **The Black Archive** solo or sharpen your aim against bots. The Windows installer includes the game and handles device sign-in automatically.
+**Operation 01 — AFTERDARK** returns with **NIGHTFALL**. Find a player-hosted match through Quick Play, share a private invite or take on five waves of Zombies.
 
-[Explore BLACKOUT PROTOCOL →](https://github.com/timmy-dev/blackout-protocol-releases)
+## Your library
 
-### Your library
+- **Discover** new releases and install games.
+- **Library** launches games, verifies files, repairs installations and manages shortcuts.
+- **Downloads** shows progress and queued updates. Pause or resume a download at any time.
+- **Party** shows the players in your current BLACKOUT PROTOCOL session.
 
-- **Discover** new Deadbyte titles as they arrive.
-- **Install and play** from one place. Choose BLACKOUT PROTOCOL during setup or add it later in Discover.
-- **Stay current** with automatic game updates while the launcher is open and idle. For the launcher itself, select **Update & restart**.
-- **Downloads** shows speed, estimated time remaining and patch notes. Pause or resume an active transfer here.
-- **Settings** lets you choose a game folder before installing your first game. Open **Library** to see playtime, verify files, repair a game or uninstall it.
+The launcher can download updates while idle. Restart when prompted to apply a launcher update. Close the game before updating it.
 
----
+[Game guide](https://github.com/timmy-dev/blackout-protocol-releases) · [Report a launcher issue](https://github.com/timmy-dev/deadbyte-interactive-launcher/issues)
 
-<sub>© 2026 Deadbyte Interactive &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Unsigned preview</sub>
+Windows x64 · Unsigned preview · Deadbyte Interactive
