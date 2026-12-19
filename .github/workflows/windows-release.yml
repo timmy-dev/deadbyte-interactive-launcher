@@ -1,0 +1,52 @@
+name: Build and publish Windows launcher
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build tools
+        run: python -m pip install -r requirements.txt
+      - name: Test distribution engine
+        run: python -m unittest -v
+      - name: Validate catalog and client
+        run: |
+          python -c "import engine; from pathlib import Path; engine.catalog_validate(engine.load_json(Path('catalog.json')))"
+          python -m py_compile launcher.py publisher.py
+      - name: Build standalone setup
+        run: |
+          python -m PyInstaller --noconfirm --clean --onefile --windowed --name DeadbyteInteractiveLauncher-Setup --icon deadbyte.ico --add-data "catalog.json;." --add-data "brand-small.png;." --add-data "blackout.jpg;." --add-data "deadbyte.ico;." launcher.py
+          $exe = Get-Item dist/DeadbyteInteractiveLauncher-Setup.exe
+          if ($exe.Length -lt 1000000) { throw "Unexpected setup size" }
+          Get-FileHash $exe -Algorithm SHA256
+      - name: Test packaged executable startup
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath (Resolve-Path 'dist/DeadbyteInteractiveLauncher-Setup.exe') -ArgumentList '--smoke-test' -PassThru
+          if (-not $p.WaitForExit(60000)) { $p.Kill(); throw "Packaged UI smoke test timed out" }
+          if ($p.ExitCode -ne 0) { throw "Packaged UI smoke test failed: $($p.ExitCode)" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DeadbyteInteractiveLauncher-Windows
+          path: dist/DeadbyteInteractiveLauncher-Setup.exe
+      - name: Publish stable release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $version = python -c "import engine; print(engine.VERSION)"
+          $tag = "v$version"
+          if ($env:GITHUB_REF_TYPE -eq "tag" -and $env:GITHUB_REF_NAME -ne $tag) { throw "Tag/version mismatch" }
+          gh release view $tag *> $null
+          if ($LASTEXITCODE -eq 0) { throw "Release already exists. Increase VERSION rather than rewriting history." }
+          gh release create $tag dist/DeadbyteInteractiveLauncher-Setup.exe --target $env:GITHUB_SHA --title "Deadbyte Interactive Launcher $tag" --notes "Initial Windows launcher preview. Unsigned per-user installer. Includes game discovery, installation, updates, verification, shortcuts and launcher updates. Windows smoke test passed; full player-side testing remains recommended."
+          if ($LASTEXITCODE -ne 0) { throw "Release upload failed" }
