@@ -14,7 +14,7 @@ Your Deadbyte games, together on Windows.
 
 ### Featured game &nbsp; / &nbsp; BLACKOUT PROTOCOL
 
-**Operation Arsenal** is live. Host a private match with friends through Epic Online Services, enter **The Black Archive** solo or sharpen your aim against bots. The Windows installer includes the game and handles device sign-in automatically.
+**Operation 01 · Afterdark** continues with the Arsenal update. Host a private match with friends through Epic Online Services, enter **The Black Archive** solo or sharpen your aim against bots. The Windows installer includes the game and handles device sign-in automatically.
 
 [Explore BLACKOUT PROTOCOL →](https://github.com/timmy-dev/blackout-protocol-releases)
 
