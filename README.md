@@ -14,14 +14,15 @@ Your Deadbyte games, together on Windows.
 
 ### Featured game &nbsp; / &nbsp; BLACKOUT PROTOCOL
 
-**Operation 01 — AFTERDARK** returns with **NIGHTFALL**. Find a player-hosted match through Quick Play, share a private invite or take on five waves of Zombies.
+**Operation 01 — AFTERDARK** continues with **PHANTOM**. Explore four new maps, join a private squad or see how long you can survive endless Zombies.
 
 ## Your library
 
 - **Discover** new releases and install games.
 - **Library** launches games, verifies files, repairs installations and manages shortcuts.
-- **Downloads** shows progress and queued updates. Pause or resume a download at any time.
-- **Party** shows the players in your current BLACKOUT PROTOCOL session.
+- **Downloads** shows queued updates, transfer speeds and a download limit. Pause or resume a download at any time.
+- **Party** shows the players in your current BLACKOUT PROTOCOL session. Pin callsigns locally and choose your avatar.
+- **Gallery** collects in-game screenshots taken with F12.
 
 The launcher can download updates while idle. Restart when prompted to apply a launcher update. Close the game before updating it.
 
