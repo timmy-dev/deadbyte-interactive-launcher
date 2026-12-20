@@ -14,13 +14,14 @@ Your Deadbyte games, together on Windows.
 
 ### Featured game &nbsp; / &nbsp; BLACKOUT PROTOCOL
 
-**Operation 01 — AFTERDARK** continues with **PHANTOM**. Explore four new maps, join a private squad or see how long you can survive endless Zombies.
+**Operation 01 — AFTERDARK** continues with **REBIRTH**. Gear up with a new operator rig, take your squad to Downtown and tune the graphics from your library.
 
 ## Your library
 
 - **Discover** new releases and install games.
 - **Library** launches games, verifies files, repairs installations and manages shortcuts.
-- **Downloads** shows queued updates, transfer speeds and a download limit. Pause or resume a download at any time.
+- **Details** shows local playtime and lets you choose a graphics preset, resolution and field of view for the next launch.
+- **Downloads** shows queued updates, transfer speeds and a download limit. Interrupted game downloads can resume when the server supports partial transfers.
 - **Party** shows the players in your current BLACKOUT PROTOCOL session. Pin callsigns locally and choose your avatar.
 - **Gallery** collects in-game screenshots taken with F12.
 
