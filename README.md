@@ -8,13 +8,15 @@ Your Deadbyte games, together on Windows.
 
 **[Download for Windows x64](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe)** &nbsp; · &nbsp; [Release notes](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest)
 
+[Deadbyte Interactive](https://deadbyte-interactive.arminiusford320.chatgpt.site/) &nbsp; · &nbsp; [Launcher overview](https://deadbyte-interactive.arminiusford320.chatgpt.site/#launcher) &nbsp; · &nbsp; [Player support](https://deadbyte-interactive.arminiusford320.chatgpt.site/#support) &nbsp; · &nbsp; [Privacy policy](https://deadbyte-interactive.arminiusford320.chatgpt.site/privacy/)
+
 </div>
 
 [![BLACKOUT PROTOCOL — Wraith in the rain over Afterhours](blackout.jpg)](https://github.com/timmy-dev/blackout-protocol-releases)
 
 ### Featured game &nbsp; / &nbsp; BLACKOUT PROTOCOL
 
-**Operation 01 — AFTERDARK** continues with **REBIRTH**. Gear up with a new operator rig, take your squad to Downtown and tune the graphics from your library.
+Explore the [Blackout Protocol campaign and arenas](https://deadbyte-interactive.arminiusford320.chatgpt.site/games/blackout-protocol/), then install the game and tune your graphics from the launcher. [Latest game release](https://github.com/timmy-dev/blackout-protocol-releases/releases/latest)
 
 ## Your library
 
